@@ -17,6 +17,7 @@ converter configurations and control techniques.
     - Renewable Energy Integration Design with Simscape[![View ​Renewable Energy Integration Design with Simscape on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/123870-renewable-energy-integration-design-with-simscape)
 - Prerequisites
 - Setup 
+- [Local MATLAB and Simulink environment](docs/LOCAL_MATLAB_SIMULINK_ENVIRONMENT.md)
 
 ---
 
